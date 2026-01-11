@@ -3,5 +3,7 @@ langchain-core
 langchain-community
 langchain-groq
 langgraph
-gradio
 python-dotenv
+
+gradio==5.9.1
+huggingface_hub==0.27.0
